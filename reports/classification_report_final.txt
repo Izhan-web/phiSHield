@@ -1,0 +1,26 @@
+Phishield — Final Test Set Evaluation Report
+Selected Model: Linear SVM (Calibrated) Final — Combined Test Set
+============================================================
+
+Summary Metrics (Phishing = Positive Class):
+Accuracy:  0.9841
+Precision: 0.9911
+Recall:    0.9634
+F1-Score:  0.9770
+ROC-AUC:   0.9972
+
+Detailed Classification Report:
+                precision    recall  f1-score   support
+
+Legitimate (0)     0.9805    0.9953    0.9879      2982
+  Phishing (1)     0.9911    0.9634    0.9770      1612
+
+      accuracy                         0.9841      4594
+     macro avg     0.9858    0.9794    0.9824      4594
+  weighted avg     0.9842    0.9841    0.9841      4594
+
+Confusion Matrix Breakdown:
+- True Positives  (TP = 1,553): Phishing emails correctly flagged as Phishing.
+- True Negatives  (TN = 2,968): Legitimate emails correctly allowed as Legitimate.
+- False Positives (FP = 14): Legitimate emails wrongly flagged as Phishing (false alarms).
+- False Negatives (FN = 59): Phishing emails missed and labeled Legitimate (highest security risk).

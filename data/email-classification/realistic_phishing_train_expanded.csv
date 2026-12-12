@@ -1,0 +1,241 @@
+text,label,label_num,category
+"Security notice from NimbusCloud: a one-time code (535886) was just used to add a new phone number. If this wasn't you, cancel the change immediately here: http://login-verify-portal.test/session",Phishing,1,otp_2fa
+Your BitForge two-factor protection is scheduled to expire today. Re-verify your device with code 238157 at http://auth-security-check.test/confirm to keep your account active.,Phishing,1,otp_2fa
+Someone requested a backup 2FA token (129833) for your DocuSphere profile. Block this request and secure your login at http://account-review-desk.test/restore,Phishing,1,otp_2fa
+"Hi, enter your current password alongside verification code 746537 at http://card-protection-hub.test/unlock so we can complete your PulseChat security migration.",Phishing,1,otp_2fa
+KeyVault Alert: multiple failed OTP attempts detected. Confirm your identity within 2 hours at http://parcel-customs-desk.test/fee or your login will be locked.,Phishing,1,otp_2fa
+"Security notice from SkyLedger: a one-time code (497357) was just used to add a new phone number. If this wasn't you, cancel the change immediately here: http://billing-reauth-center.test/pay",Phishing,1,otp_2fa
+Your VeloMail two-factor protection is scheduled to expire today. Re-verify your device with code 436580 at http://198.51.100.44/webmail-sync to keep your account active.,Phishing,1,otp_2fa
+Someone requested a backup 2FA token (388478) for your GridSync profile. Block this request and secure your login at http://workspace-sso-alert.test/signin,Phishing,1,otp_2fa
+"Hi, enter your current password alongside verification code 293892 at http://login-verify-portal.test/session so we can complete your CodeHarbor security migration.",Phishing,1,otp_2fa
+SafeNote Alert: multiple failed OTP attempts detected. Confirm your identity within 2 hours at http://auth-security-check.test/confirm or your login will be locked.,Phishing,1,otp_2fa
+"Security notice from DataLoom: a one-time code (617630) was just used to add a new phone number. If this wasn't you, cancel the change immediately here: http://account-review-desk.test/restore",Phishing,1,otp_2fa
+Your ClearDesk two-factor protection is scheduled to expire today. Re-verify your device with code 125103 at http://card-protection-hub.test/unlock to keep your account active.,Phishing,1,otp_2fa
+Someone requested a backup 2FA token (953198) for your NimbusCloud profile. Block this request and secure your login at http://parcel-customs-desk.test/fee,Phishing,1,otp_2fa
+"Hi, enter your current password alongside verification code 591961 at http://billing-reauth-center.test/pay so we can complete your BitForge security migration.",Phishing,1,otp_2fa
+DocuSphere Alert: multiple failed OTP attempts detected. Confirm your identity within 2 hours at http://198.51.100.44/webmail-sync or your login will be locked.,Phishing,1,otp_2fa
+"Security notice from PulseChat: a one-time code (263399) was just used to add a new phone number. If this wasn't you, cancel the change immediately here: http://workspace-sso-alert.test/signin",Phishing,1,otp_2fa
+Your KeyVault two-factor protection is scheduled to expire today. Re-verify your device with code 701664 at http://login-verify-portal.test/session to keep your account active.,Phishing,1,otp_2fa
+Someone requested a backup 2FA token (900215) for your SkyLedger profile. Block this request and secure your login at http://auth-security-check.test/confirm,Phishing,1,otp_2fa
+"Hi, enter your current password alongside verification code 804560 at http://account-review-desk.test/restore so we can complete your VeloMail security migration.",Phishing,1,otp_2fa
+GridSync Alert: multiple failed OTP attempts detected. Confirm your identity within 2 hours at http://card-protection-hub.test/unlock or your login will be locked.,Phishing,1,otp_2fa
+"Security notice from CodeHarbor: a one-time code (225724) was just used to add a new phone number. If this wasn't you, cancel the change immediately here: http://parcel-customs-desk.test/fee",Phishing,1,otp_2fa
+Your SafeNote two-factor protection is scheduled to expire today. Re-verify your device with code 128285 at http://billing-reauth-center.test/pay to keep your account active.,Phishing,1,otp_2fa
+Someone requested a backup 2FA token (232935) for your DataLoom profile. Block this request and secure your login at http://198.51.100.44/webmail-sync,Phishing,1,otp_2fa
+"Hi, enter your current password alongside verification code 630351 at http://workspace-sso-alert.test/signin so we can complete your ClearDesk security migration.",Phishing,1,otp_2fa
+NimbusCloud Alert: multiple failed OTP attempts detected. Confirm your identity within 2 hours at http://login-verify-portal.test/session or your login will be locked.,Phishing,1,otp_2fa
+"Security notice from BitForge: a one-time code (288574) was just used to add a new phone number. If this wasn't you, cancel the change immediately here: http://auth-security-check.test/confirm",Phishing,1,otp_2fa
+Your DocuSphere two-factor protection is scheduled to expire today. Re-verify your device with code 453259 at http://account-review-desk.test/restore to keep your account active.,Phishing,1,otp_2fa
+Someone requested a backup 2FA token (227098) for your PulseChat profile. Block this request and secure your login at http://card-protection-hub.test/unlock,Phishing,1,otp_2fa
+"Hi, enter your current password alongside verification code 279768 at http://parcel-customs-desk.test/fee so we can complete your KeyVault security migration.",Phishing,1,otp_2fa
+SkyLedger Alert: multiple failed OTP attempts detected. Confirm your identity within 2 hours at http://billing-reauth-center.test/pay or your login will be locked.,Phishing,1,otp_2fa
+Your DocuSphere password expires in 24 hours due to a mandatory policy update. Keep your current password by signing in at http://auth-security-check.test/confirm,Phishing,1,password_change
+"Notice: your PulseChat password was changed from an unrecognized device. If you did not make this change, click http://account-review-desk.test/restore to revert it immediately.",Phishing,1,password_change
+IT Security: all KeyVault users must re-confirm their login password before Friday. Update your credentials here: http://card-protection-hub.test/unlock,Phishing,1,password_change
+"We received a request to reset your SkyLedger passphrase. If you did not submit this, open http://parcel-customs-desk.test/fee and enter your current password to cancel.",Phishing,1,password_change
+Final reminder: your VeloMail account password has not been verified this quarter. Log in at http://billing-reauth-center.test/pay to avoid temporary suspension.,Phishing,1,password_change
+Your GridSync password expires in 24 hours due to a mandatory policy update. Keep your current password by signing in at http://198.51.100.44/webmail-sync,Phishing,1,password_change
+"Notice: your CodeHarbor password was changed from an unrecognized device. If you did not make this change, click http://workspace-sso-alert.test/signin to revert it immediately.",Phishing,1,password_change
+IT Security: all SafeNote users must re-confirm their login password before Friday. Update your credentials here: http://login-verify-portal.test/session,Phishing,1,password_change
+"We received a request to reset your DataLoom passphrase. If you did not submit this, open http://auth-security-check.test/confirm and enter your current password to cancel.",Phishing,1,password_change
+Final reminder: your ClearDesk account password has not been verified this quarter. Log in at http://account-review-desk.test/restore to avoid temporary suspension.,Phishing,1,password_change
+Your NimbusCloud password expires in 24 hours due to a mandatory policy update. Keep your current password by signing in at http://card-protection-hub.test/unlock,Phishing,1,password_change
+"Notice: your BitForge password was changed from an unrecognized device. If you did not make this change, click http://parcel-customs-desk.test/fee to revert it immediately.",Phishing,1,password_change
+IT Security: all DocuSphere users must re-confirm their login password before Friday. Update your credentials here: http://billing-reauth-center.test/pay,Phishing,1,password_change
+"We received a request to reset your PulseChat passphrase. If you did not submit this, open http://198.51.100.44/webmail-sync and enter your current password to cancel.",Phishing,1,password_change
+Final reminder: your KeyVault account password has not been verified this quarter. Log in at http://workspace-sso-alert.test/signin to avoid temporary suspension.,Phishing,1,password_change
+Your SkyLedger password expires in 24 hours due to a mandatory policy update. Keep your current password by signing in at http://login-verify-portal.test/session,Phishing,1,password_change
+"Notice: your VeloMail password was changed from an unrecognized device. If you did not make this change, click http://auth-security-check.test/confirm to revert it immediately.",Phishing,1,password_change
+IT Security: all GridSync users must re-confirm their login password before Friday. Update your credentials here: http://account-review-desk.test/restore,Phishing,1,password_change
+"We received a request to reset your CodeHarbor passphrase. If you did not submit this, open http://card-protection-hub.test/unlock and enter your current password to cancel.",Phishing,1,password_change
+Final reminder: your SafeNote account password has not been verified this quarter. Log in at http://parcel-customs-desk.test/fee to avoid temporary suspension.,Phishing,1,password_change
+Your DataLoom password expires in 24 hours due to a mandatory policy update. Keep your current password by signing in at http://billing-reauth-center.test/pay,Phishing,1,password_change
+"Notice: your ClearDesk password was changed from an unrecognized device. If you did not make this change, click http://198.51.100.44/webmail-sync to revert it immediately.",Phishing,1,password_change
+IT Security: all NimbusCloud users must re-confirm their login password before Friday. Update your credentials here: http://workspace-sso-alert.test/signin,Phishing,1,password_change
+"We received a request to reset your BitForge passphrase. If you did not submit this, open http://login-verify-portal.test/session and enter your current password to cancel.",Phishing,1,password_change
+Final reminder: your DocuSphere account password has not been verified this quarter. Log in at http://auth-security-check.test/confirm to avoid temporary suspension.,Phishing,1,password_change
+Your PulseChat password expires in 24 hours due to a mandatory policy update. Keep your current password by signing in at http://account-review-desk.test/restore,Phishing,1,password_change
+"Notice: your KeyVault password was changed from an unrecognized device. If you did not make this change, click http://card-protection-hub.test/unlock to revert it immediately.",Phishing,1,password_change
+IT Security: all SkyLedger users must re-confirm their login password before Friday. Update your credentials here: http://parcel-customs-desk.test/fee,Phishing,1,password_change
+"We received a request to reset your VeloMail passphrase. If you did not submit this, open http://billing-reauth-center.test/pay and enter your current password to cancel.",Phishing,1,password_change
+Final reminder: your GridSync account password has not been verified this quarter. Log in at http://198.51.100.44/webmail-sync to avoid temporary suspension.,Phishing,1,password_change
+Unusual sign-in activity detected on your KeyVault workspace from an unfamiliar country. Review the session and verify your account at http://account-review-desk.test/restore,Phishing,1,login_alert
+Your SkyLedger mailbox is 98% full and incoming emails are queued. Sign in at the storage portal http://card-protection-hub.test/unlock to release held messages.,Phishing,1,login_alert
+New administrator login on VeloMail requires your approval. Confirm whether this was authorized by signing in at http://parcel-customs-desk.test/fee,Phishing,1,login_alert
+Warning: your GridSync account has been temporarily restricted after suspicious API requests. Restore full access at http://billing-reauth-center.test/pay,Phishing,1,login_alert
+A confidential HR document was shared with your CodeHarbor email. Authenticate your corporate credentials to view it: http://198.51.100.44/webmail-sync,Phishing,1,login_alert
+Unusual sign-in activity detected on your SafeNote workspace from an unfamiliar country. Review the session and verify your account at http://workspace-sso-alert.test/signin,Phishing,1,login_alert
+Your DataLoom mailbox is 98% full and incoming emails are queued. Sign in at the storage portal http://login-verify-portal.test/session to release held messages.,Phishing,1,login_alert
+New administrator login on ClearDesk requires your approval. Confirm whether this was authorized by signing in at http://auth-security-check.test/confirm,Phishing,1,login_alert
+Warning: your NimbusCloud account has been temporarily restricted after suspicious API requests. Restore full access at http://account-review-desk.test/restore,Phishing,1,login_alert
+A confidential HR document was shared with your BitForge email. Authenticate your corporate credentials to view it: http://card-protection-hub.test/unlock,Phishing,1,login_alert
+Unusual sign-in activity detected on your DocuSphere workspace from an unfamiliar country. Review the session and verify your account at http://parcel-customs-desk.test/fee,Phishing,1,login_alert
+Your PulseChat mailbox is 98% full and incoming emails are queued. Sign in at the storage portal http://billing-reauth-center.test/pay to release held messages.,Phishing,1,login_alert
+New administrator login on KeyVault requires your approval. Confirm whether this was authorized by signing in at http://198.51.100.44/webmail-sync,Phishing,1,login_alert
+Warning: your SkyLedger account has been temporarily restricted after suspicious API requests. Restore full access at http://workspace-sso-alert.test/signin,Phishing,1,login_alert
+A confidential HR document was shared with your VeloMail email. Authenticate your corporate credentials to view it: http://login-verify-portal.test/session,Phishing,1,login_alert
+Unusual sign-in activity detected on your GridSync workspace from an unfamiliar country. Review the session and verify your account at http://auth-security-check.test/confirm,Phishing,1,login_alert
+Your CodeHarbor mailbox is 98% full and incoming emails are queued. Sign in at the storage portal http://account-review-desk.test/restore to release held messages.,Phishing,1,login_alert
+New administrator login on SafeNote requires your approval. Confirm whether this was authorized by signing in at http://card-protection-hub.test/unlock,Phishing,1,login_alert
+Warning: your DataLoom account has been temporarily restricted after suspicious API requests. Restore full access at http://parcel-customs-desk.test/fee,Phishing,1,login_alert
+A confidential HR document was shared with your ClearDesk email. Authenticate your corporate credentials to view it: http://billing-reauth-center.test/pay,Phishing,1,login_alert
+Unusual sign-in activity detected on your NimbusCloud workspace from an unfamiliar country. Review the session and verify your account at http://198.51.100.44/webmail-sync,Phishing,1,login_alert
+Your BitForge mailbox is 98% full and incoming emails are queued. Sign in at the storage portal http://workspace-sso-alert.test/signin to release held messages.,Phishing,1,login_alert
+New administrator login on DocuSphere requires your approval. Confirm whether this was authorized by signing in at http://login-verify-portal.test/session,Phishing,1,login_alert
+Warning: your PulseChat account has been temporarily restricted after suspicious API requests. Restore full access at http://auth-security-check.test/confirm,Phishing,1,login_alert
+A confidential HR document was shared with your KeyVault email. Authenticate your corporate credentials to view it: http://account-review-desk.test/restore,Phishing,1,login_alert
+Unusual sign-in activity detected on your SkyLedger workspace from an unfamiliar country. Review the session and verify your account at http://card-protection-hub.test/unlock,Phishing,1,login_alert
+Your VeloMail mailbox is 98% full and incoming emails are queued. Sign in at the storage portal http://parcel-customs-desk.test/fee to release held messages.,Phishing,1,login_alert
+New administrator login on GridSync requires your approval. Confirm whether this was authorized by signing in at http://billing-reauth-center.test/pay,Phishing,1,login_alert
+Warning: your CodeHarbor account has been temporarily restricted after suspicious API requests. Restore full access at http://198.51.100.44/webmail-sync,Phishing,1,login_alert
+A confidential HR document was shared with your SafeNote email. Authenticate your corporate credentials to view it: http://workspace-sso-alert.test/signin,Phishing,1,login_alert
+Crestview Bank Security: your debit card was temporarily frozen after a $1223.98 charge attempt. Unlock your card by confirming your PIN at http://card-protection-hub.test/unlock,Phishing,1,bank_notification
+An outgoing wire transfer of $2583.95 is queued on your Riverstone Credit Union checking account. Click http://parcel-customs-desk.test/fee immediately if you did not authorize this transfer.,Phishing,1,bank_notification
+Your First Meridian online banking access requires urgent re-verification. Sign in at http://billing-reauth-center.test/pay within 24 hours to prevent account hold.,Phishing,1,bank_notification
+Liberty Trust Notice: your monthly statement could not be delivered due to outdated KYC details. Update your profile at http://198.51.100.44/webmail-sync,Phishing,1,bank_notification
+Fraud Alert from Summit Savings: unusual ATM activity detected. Confirm your card number and expiration date at http://workspace-sso-alert.test/signin to keep your account open.,Phishing,1,bank_notification
+Pacific Commercial Bank Security: your debit card was temporarily frozen after a $266.50 charge attempt. Unlock your card by confirming your PIN at http://login-verify-portal.test/session,Phishing,1,bank_notification
+An outgoing wire transfer of $939.76 is queued on your Beacon Financial checking account. Click http://auth-security-check.test/confirm immediately if you did not authorize this transfer.,Phishing,1,bank_notification
+Your Harborline Bank online banking access requires urgent re-verification. Sign in at http://account-review-desk.test/restore within 24 hours to prevent account hold.,Phishing,1,bank_notification
+Crestview Bank Notice: your monthly statement could not be delivered due to outdated KYC details. Update your profile at http://card-protection-hub.test/unlock,Phishing,1,bank_notification
+Fraud Alert from Riverstone Credit Union: unusual ATM activity detected. Confirm your card number and expiration date at http://parcel-customs-desk.test/fee to keep your account open.,Phishing,1,bank_notification
+First Meridian Security: your debit card was temporarily frozen after a $1564.49 charge attempt. Unlock your card by confirming your PIN at http://billing-reauth-center.test/pay,Phishing,1,bank_notification
+An outgoing wire transfer of $3471.31 is queued on your Liberty Trust checking account. Click http://198.51.100.44/webmail-sync immediately if you did not authorize this transfer.,Phishing,1,bank_notification
+Your Summit Savings online banking access requires urgent re-verification. Sign in at http://workspace-sso-alert.test/signin within 24 hours to prevent account hold.,Phishing,1,bank_notification
+Pacific Commercial Bank Notice: your monthly statement could not be delivered due to outdated KYC details. Update your profile at http://login-verify-portal.test/session,Phishing,1,bank_notification
+Fraud Alert from Beacon Financial: unusual ATM activity detected. Confirm your card number and expiration date at http://auth-security-check.test/confirm to keep your account open.,Phishing,1,bank_notification
+Harborline Bank Security: your debit card was temporarily frozen after a $572.71 charge attempt. Unlock your card by confirming your PIN at http://account-review-desk.test/restore,Phishing,1,bank_notification
+An outgoing wire transfer of $1301.31 is queued on your Crestview Bank checking account. Click http://card-protection-hub.test/unlock immediately if you did not authorize this transfer.,Phishing,1,bank_notification
+Your Riverstone Credit Union online banking access requires urgent re-verification. Sign in at http://parcel-customs-desk.test/fee within 24 hours to prevent account hold.,Phishing,1,bank_notification
+First Meridian Notice: your monthly statement could not be delivered due to outdated KYC details. Update your profile at http://billing-reauth-center.test/pay,Phishing,1,bank_notification
+Fraud Alert from Liberty Trust: unusual ATM activity detected. Confirm your card number and expiration date at http://198.51.100.44/webmail-sync to keep your account open.,Phishing,1,bank_notification
+Summit Savings Security: your debit card was temporarily frozen after a $665.58 charge attempt. Unlock your card by confirming your PIN at http://workspace-sso-alert.test/signin,Phishing,1,bank_notification
+An outgoing wire transfer of $2013.95 is queued on your Pacific Commercial Bank checking account. Click http://login-verify-portal.test/session immediately if you did not authorize this transfer.,Phishing,1,bank_notification
+Your Beacon Financial online banking access requires urgent re-verification. Sign in at http://auth-security-check.test/confirm within 24 hours to prevent account hold.,Phishing,1,bank_notification
+Harborline Bank Notice: your monthly statement could not be delivered due to outdated KYC details. Update your profile at http://account-review-desk.test/restore,Phishing,1,bank_notification
+Fraud Alert from Crestview Bank: unusual ATM activity detected. Confirm your card number and expiration date at http://card-protection-hub.test/unlock to keep your account open.,Phishing,1,bank_notification
+Riverstone Credit Union Security: your debit card was temporarily frozen after a $2791.67 charge attempt. Unlock your card by confirming your PIN at http://parcel-customs-desk.test/fee,Phishing,1,bank_notification
+An outgoing wire transfer of $1949.79 is queued on your First Meridian checking account. Click http://billing-reauth-center.test/pay immediately if you did not authorize this transfer.,Phishing,1,bank_notification
+Your Liberty Trust online banking access requires urgent re-verification. Sign in at http://198.51.100.44/webmail-sync within 24 hours to prevent account hold.,Phishing,1,bank_notification
+Summit Savings Notice: your monthly statement could not be delivered due to outdated KYC details. Update your profile at http://workspace-sso-alert.test/signin,Phishing,1,bank_notification
+Fraud Alert from Pacific Commercial Bank: unusual ATM activity detected. Confirm your card number and expiration date at http://login-verify-portal.test/session to keep your account open.,Phishing,1,bank_notification
+"Thank you for your MapleGoods order of $1262.58 for 2x Gift Cards. If you did not place this order, cancel it immediately and request a refund at http://parcel-customs-desk.test/fee",Phishing,1,order_confirmation
+Your BrightHome purchase could not be processed because of a billing mismatch. Re-enter your card details at http://billing-reauth-center.test/pay within 12 hours.,Phishing,1,order_confirmation
+Order confirmation: $303.78 has been charged to your account for an electronics order at TrailGear. Dispute this charge here: http://198.51.100.44/webmail-sync,Phishing,1,order_confirmation
+Action needed for your FreshPantry order: verify your billing address and CVV at http://workspace-sso-alert.test/signin before we can release your shipment.,Phishing,1,order_confirmation
+Receipt #Fake-1384: your CraftWorkshop digital voucher ($1047.11) is pending approval. Sign in at http://login-verify-portal.test/session to claim or cancel.,Phishing,1,order_confirmation
+"Thank you for your AudioLab order of $1058.86 for 2x Gift Cards. If you did not place this order, cancel it immediately and request a refund at http://auth-security-check.test/confirm",Phishing,1,order_confirmation
+Your PaperTrail Books purchase could not be processed because of a billing mismatch. Re-enter your card details at http://account-review-desk.test/restore within 12 hours.,Phishing,1,order_confirmation
+Order confirmation: $1056.72 has been charged to your account for an electronics order at KitchenCraft. Dispute this charge here: http://card-protection-hub.test/unlock,Phishing,1,order_confirmation
+Action needed for your MapleGoods order: verify your billing address and CVV at http://parcel-customs-desk.test/fee before we can release your shipment.,Phishing,1,order_confirmation
+Receipt #Fake-3660: your BrightHome digital voucher ($900.41) is pending approval. Sign in at http://billing-reauth-center.test/pay to claim or cancel.,Phishing,1,order_confirmation
+"Thank you for your TrailGear order of $1044.74 for 2x Gift Cards. If you did not place this order, cancel it immediately and request a refund at http://198.51.100.44/webmail-sync",Phishing,1,order_confirmation
+Your FreshPantry purchase could not be processed because of a billing mismatch. Re-enter your card details at http://workspace-sso-alert.test/signin within 12 hours.,Phishing,1,order_confirmation
+Order confirmation: $956.91 has been charged to your account for an electronics order at CraftWorkshop. Dispute this charge here: http://login-verify-portal.test/session,Phishing,1,order_confirmation
+Action needed for your AudioLab order: verify your billing address and CVV at http://auth-security-check.test/confirm before we can release your shipment.,Phishing,1,order_confirmation
+Receipt #Fake-7127: your PaperTrail Books digital voucher ($635.69) is pending approval. Sign in at http://account-review-desk.test/restore to claim or cancel.,Phishing,1,order_confirmation
+"Thank you for your KitchenCraft order of $787.24 for 2x Gift Cards. If you did not place this order, cancel it immediately and request a refund at http://card-protection-hub.test/unlock",Phishing,1,order_confirmation
+Your MapleGoods purchase could not be processed because of a billing mismatch. Re-enter your card details at http://parcel-customs-desk.test/fee within 12 hours.,Phishing,1,order_confirmation
+Order confirmation: $490.13 has been charged to your account for an electronics order at BrightHome. Dispute this charge here: http://billing-reauth-center.test/pay,Phishing,1,order_confirmation
+Action needed for your TrailGear order: verify your billing address and CVV at http://198.51.100.44/webmail-sync before we can release your shipment.,Phishing,1,order_confirmation
+Receipt #Fake-8621: your FreshPantry digital voucher ($281.75) is pending approval. Sign in at http://workspace-sso-alert.test/signin to claim or cancel.,Phishing,1,order_confirmation
+"Thank you for your CraftWorkshop order of $444.36 for 2x Gift Cards. If you did not place this order, cancel it immediately and request a refund at http://login-verify-portal.test/session",Phishing,1,order_confirmation
+Your AudioLab purchase could not be processed because of a billing mismatch. Re-enter your card details at http://auth-security-check.test/confirm within 12 hours.,Phishing,1,order_confirmation
+Order confirmation: $937.28 has been charged to your account for an electronics order at PaperTrail Books. Dispute this charge here: http://account-review-desk.test/restore,Phishing,1,order_confirmation
+Action needed for your KitchenCraft order: verify your billing address and CVV at http://card-protection-hub.test/unlock before we can release your shipment.,Phishing,1,order_confirmation
+Receipt #Fake-8495: your MapleGoods digital voucher ($597.68) is pending approval. Sign in at http://parcel-customs-desk.test/fee to claim or cancel.,Phishing,1,order_confirmation
+"Thank you for your BrightHome order of $212.46 for 2x Gift Cards. If you did not place this order, cancel it immediately and request a refund at http://billing-reauth-center.test/pay",Phishing,1,order_confirmation
+Your TrailGear purchase could not be processed because of a billing mismatch. Re-enter your card details at http://198.51.100.44/webmail-sync within 12 hours.,Phishing,1,order_confirmation
+Order confirmation: $901.22 has been charged to your account for an electronics order at FreshPantry. Dispute this charge here: http://workspace-sso-alert.test/signin,Phishing,1,order_confirmation
+Action needed for your CraftWorkshop order: verify your billing address and CVV at http://login-verify-portal.test/session before we can release your shipment.,Phishing,1,order_confirmation
+Receipt #Fake-2177: your AudioLab digital voucher ($452.27) is pending approval. Sign in at http://auth-security-check.test/confirm to claim or cancel.,Phishing,1,order_confirmation
+SwiftParcel Notice: your parcel is held at the distribution center due to an unpaid $2.50 handling fee. Pay online at http://billing-reauth-center.test/pay to schedule delivery.,Phishing,1,delivery_update
+Delivery attempt failed: MetroCourier could not confirm your street address. Re-enter your address and phone number at http://198.51.100.44/webmail-sync,Phishing,1,delivery_update
+Your NorthLine Express shipment requires customs clearance before release. Submit your payment card for the $3.80 duty fee at http://workspace-sso-alert.test/signin,Phishing,1,delivery_update
+Final notice from ParcelDirect: unclaimed package will be returned to sender tomorrow unless you confirm delivery details at http://login-verify-portal.test/session,Phishing,1,delivery_update
+Track & Release (BlueSky Logistics): a signature waiver and $1.99 redelivery charge are needed for your parcel. Complete the form at http://auth-security-check.test/confirm,Phishing,1,delivery_update
+CityPost Notice: your parcel is held at the distribution center due to an unpaid $2.50 handling fee. Pay online at http://account-review-desk.test/restore to schedule delivery.,Phishing,1,delivery_update
+Delivery attempt failed: SwiftParcel could not confirm your street address. Re-enter your address and phone number at http://card-protection-hub.test/unlock,Phishing,1,delivery_update
+Your MetroCourier shipment requires customs clearance before release. Submit your payment card for the $3.80 duty fee at http://parcel-customs-desk.test/fee,Phishing,1,delivery_update
+Final notice from NorthLine Express: unclaimed package will be returned to sender tomorrow unless you confirm delivery details at http://billing-reauth-center.test/pay,Phishing,1,delivery_update
+Track & Release (ParcelDirect): a signature waiver and $1.99 redelivery charge are needed for your parcel. Complete the form at http://198.51.100.44/webmail-sync,Phishing,1,delivery_update
+BlueSky Logistics Notice: your parcel is held at the distribution center due to an unpaid $2.50 handling fee. Pay online at http://workspace-sso-alert.test/signin to schedule delivery.,Phishing,1,delivery_update
+Delivery attempt failed: CityPost could not confirm your street address. Re-enter your address and phone number at http://login-verify-portal.test/session,Phishing,1,delivery_update
+Your SwiftParcel shipment requires customs clearance before release. Submit your payment card for the $3.80 duty fee at http://auth-security-check.test/confirm,Phishing,1,delivery_update
+Final notice from MetroCourier: unclaimed package will be returned to sender tomorrow unless you confirm delivery details at http://account-review-desk.test/restore,Phishing,1,delivery_update
+Track & Release (NorthLine Express): a signature waiver and $1.99 redelivery charge are needed for your parcel. Complete the form at http://card-protection-hub.test/unlock,Phishing,1,delivery_update
+ParcelDirect Notice: your parcel is held at the distribution center due to an unpaid $2.50 handling fee. Pay online at http://parcel-customs-desk.test/fee to schedule delivery.,Phishing,1,delivery_update
+Delivery attempt failed: BlueSky Logistics could not confirm your street address. Re-enter your address and phone number at http://billing-reauth-center.test/pay,Phishing,1,delivery_update
+Your CityPost shipment requires customs clearance before release. Submit your payment card for the $3.80 duty fee at http://198.51.100.44/webmail-sync,Phishing,1,delivery_update
+Final notice from SwiftParcel: unclaimed package will be returned to sender tomorrow unless you confirm delivery details at http://workspace-sso-alert.test/signin,Phishing,1,delivery_update
+Track & Release (MetroCourier): a signature waiver and $1.99 redelivery charge are needed for your parcel. Complete the form at http://login-verify-portal.test/session,Phishing,1,delivery_update
+NorthLine Express Notice: your parcel is held at the distribution center due to an unpaid $2.50 handling fee. Pay online at http://auth-security-check.test/confirm to schedule delivery.,Phishing,1,delivery_update
+Delivery attempt failed: ParcelDirect could not confirm your street address. Re-enter your address and phone number at http://account-review-desk.test/restore,Phishing,1,delivery_update
+Your BlueSky Logistics shipment requires customs clearance before release. Submit your payment card for the $3.80 duty fee at http://card-protection-hub.test/unlock,Phishing,1,delivery_update
+Final notice from CityPost: unclaimed package will be returned to sender tomorrow unless you confirm delivery details at http://parcel-customs-desk.test/fee,Phishing,1,delivery_update
+Track & Release (SwiftParcel): a signature waiver and $1.99 redelivery charge are needed for your parcel. Complete the form at http://billing-reauth-center.test/pay,Phishing,1,delivery_update
+MetroCourier Notice: your parcel is held at the distribution center due to an unpaid $2.50 handling fee. Pay online at http://198.51.100.44/webmail-sync to schedule delivery.,Phishing,1,delivery_update
+Delivery attempt failed: NorthLine Express could not confirm your street address. Re-enter your address and phone number at http://workspace-sso-alert.test/signin,Phishing,1,delivery_update
+Your ParcelDirect shipment requires customs clearance before release. Submit your payment card for the $3.80 duty fee at http://login-verify-portal.test/session,Phishing,1,delivery_update
+Final notice from BlueSky Logistics: unclaimed package will be returned to sender tomorrow unless you confirm delivery details at http://auth-security-check.test/confirm,Phishing,1,delivery_update
+Track & Release (CityPost): a signature waiver and $1.99 redelivery charge are needed for your parcel. Complete the form at http://account-review-desk.test/restore,Phishing,1,delivery_update
+Payment Declined: your VeloMail invoice of $186.19 failed to process. Update your payment method today at http://198.51.100.44/webmail-sync to avoid service interruption.,Phishing,1,billing_payment
+Overdue Invoice Notice: $616.57 remains unpaid on your GridSync account. Open the secure settlement link http://workspace-sso-alert.test/signin to submit payment.,Phishing,1,billing_payment
+You have an unclaimed billing refund of $132.13 from CodeHarbor. Enter your bank account details at http://login-verify-portal.test/session to receive your deposit.,Phishing,1,billing_payment
+Autopay Error on SafeNote: your card on file was rejected. Re-enter your full card number and billing ZIP at http://auth-security-check.test/confirm,Phishing,1,billing_payment
+Tax & Billing Refund: $219.44 is ready for direct transfer. Confirm your identity and bank routing number at http://account-review-desk.test/restore,Phishing,1,billing_payment
+Payment Declined: your ClearDesk invoice of $447.35 failed to process. Update your payment method today at http://card-protection-hub.test/unlock to avoid service interruption.,Phishing,1,billing_payment
+Overdue Invoice Notice: $740.81 remains unpaid on your NimbusCloud account. Open the secure settlement link http://parcel-customs-desk.test/fee to submit payment.,Phishing,1,billing_payment
+You have an unclaimed billing refund of $203.34 from BitForge. Enter your bank account details at http://billing-reauth-center.test/pay to receive your deposit.,Phishing,1,billing_payment
+Autopay Error on DocuSphere: your card on file was rejected. Re-enter your full card number and billing ZIP at http://198.51.100.44/webmail-sync,Phishing,1,billing_payment
+Tax & Billing Refund: $482.61 is ready for direct transfer. Confirm your identity and bank routing number at http://workspace-sso-alert.test/signin,Phishing,1,billing_payment
+Payment Declined: your KeyVault invoice of $167.71 failed to process. Update your payment method today at http://login-verify-portal.test/session to avoid service interruption.,Phishing,1,billing_payment
+Overdue Invoice Notice: $132.24 remains unpaid on your SkyLedger account. Open the secure settlement link http://auth-security-check.test/confirm to submit payment.,Phishing,1,billing_payment
+You have an unclaimed billing refund of $275.43 from VeloMail. Enter your bank account details at http://account-review-desk.test/restore to receive your deposit.,Phishing,1,billing_payment
+Autopay Error on GridSync: your card on file was rejected. Re-enter your full card number and billing ZIP at http://card-protection-hub.test/unlock,Phishing,1,billing_payment
+Tax & Billing Refund: $749.17 is ready for direct transfer. Confirm your identity and bank routing number at http://parcel-customs-desk.test/fee,Phishing,1,billing_payment
+Payment Declined: your SafeNote invoice of $825.49 failed to process. Update your payment method today at http://billing-reauth-center.test/pay to avoid service interruption.,Phishing,1,billing_payment
+Overdue Invoice Notice: $427.88 remains unpaid on your DataLoom account. Open the secure settlement link http://198.51.100.44/webmail-sync to submit payment.,Phishing,1,billing_payment
+You have an unclaimed billing refund of $464.33 from ClearDesk. Enter your bank account details at http://workspace-sso-alert.test/signin to receive your deposit.,Phishing,1,billing_payment
+Autopay Error on NimbusCloud: your card on file was rejected. Re-enter your full card number and billing ZIP at http://login-verify-portal.test/session,Phishing,1,billing_payment
+Tax & Billing Refund: $807.26 is ready for direct transfer. Confirm your identity and bank routing number at http://auth-security-check.test/confirm,Phishing,1,billing_payment
+Payment Declined: your DocuSphere invoice of $47.93 failed to process. Update your payment method today at http://account-review-desk.test/restore to avoid service interruption.,Phishing,1,billing_payment
+Overdue Invoice Notice: $538.15 remains unpaid on your PulseChat account. Open the secure settlement link http://card-protection-hub.test/unlock to submit payment.,Phishing,1,billing_payment
+You have an unclaimed billing refund of $368.69 from KeyVault. Enter your bank account details at http://parcel-customs-desk.test/fee to receive your deposit.,Phishing,1,billing_payment
+Autopay Error on SkyLedger: your card on file was rejected. Re-enter your full card number and billing ZIP at http://billing-reauth-center.test/pay,Phishing,1,billing_payment
+Tax & Billing Refund: $197.26 is ready for direct transfer. Confirm your identity and bank routing number at http://198.51.100.44/webmail-sync,Phishing,1,billing_payment
+Payment Declined: your GridSync invoice of $175.51 failed to process. Update your payment method today at http://workspace-sso-alert.test/signin to avoid service interruption.,Phishing,1,billing_payment
+Overdue Invoice Notice: $469.97 remains unpaid on your CodeHarbor account. Open the secure settlement link http://login-verify-portal.test/session to submit payment.,Phishing,1,billing_payment
+You have an unclaimed billing refund of $254.94 from SafeNote. Enter your bank account details at http://auth-security-check.test/confirm to receive your deposit.,Phishing,1,billing_payment
+Autopay Error on DataLoom: your card on file was rejected. Re-enter your full card number and billing ZIP at http://account-review-desk.test/restore,Phishing,1,billing_payment
+Tax & Billing Refund: $534.23 is ready for direct transfer. Confirm your identity and bank routing number at http://card-protection-hub.test/unlock,Phishing,1,billing_payment
+Your CodeHarbor subscription has been suspended because your annual renewal payment failed. Restore access immediately at http://workspace-sso-alert.test/signin,Phishing,1,subscription_update
+Notice: your SafeNote cloud files will be permanently deleted in 48 hours unless you renew your billing card at http://login-verify-portal.test/session,Phishing,1,subscription_update
+Congratulations! As a loyal DataLoom subscriber you won a $500 reward card. Claim your prize now at http://auth-security-check.test/confirm,Phishing,1,subscription_update
+Action required: ClearDesk Terms update requires you to re-authenticate your email and password at http://account-review-desk.test/restore before midnight.,Phishing,1,subscription_update
+Your NimbusCloud workspace was downgraded due to an unverified payment profile. Confirm your credit card at http://card-protection-hub.test/unlock to reactivate.,Phishing,1,subscription_update
+Your BitForge subscription has been suspended because your annual renewal payment failed. Restore access immediately at http://parcel-customs-desk.test/fee,Phishing,1,subscription_update
+Notice: your DocuSphere cloud files will be permanently deleted in 48 hours unless you renew your billing card at http://billing-reauth-center.test/pay,Phishing,1,subscription_update
+Congratulations! As a loyal PulseChat subscriber you won a $500 reward card. Claim your prize now at http://198.51.100.44/webmail-sync,Phishing,1,subscription_update
+Action required: KeyVault Terms update requires you to re-authenticate your email and password at http://workspace-sso-alert.test/signin before midnight.,Phishing,1,subscription_update
+Your SkyLedger workspace was downgraded due to an unverified payment profile. Confirm your credit card at http://login-verify-portal.test/session to reactivate.,Phishing,1,subscription_update
+Your VeloMail subscription has been suspended because your annual renewal payment failed. Restore access immediately at http://auth-security-check.test/confirm,Phishing,1,subscription_update
+Notice: your GridSync cloud files will be permanently deleted in 48 hours unless you renew your billing card at http://account-review-desk.test/restore,Phishing,1,subscription_update
+Congratulations! As a loyal CodeHarbor subscriber you won a $500 reward card. Claim your prize now at http://card-protection-hub.test/unlock,Phishing,1,subscription_update
+Action required: SafeNote Terms update requires you to re-authenticate your email and password at http://parcel-customs-desk.test/fee before midnight.,Phishing,1,subscription_update
+Your DataLoom workspace was downgraded due to an unverified payment profile. Confirm your credit card at http://billing-reauth-center.test/pay to reactivate.,Phishing,1,subscription_update
+Your ClearDesk subscription has been suspended because your annual renewal payment failed. Restore access immediately at http://198.51.100.44/webmail-sync,Phishing,1,subscription_update
+Notice: your NimbusCloud cloud files will be permanently deleted in 48 hours unless you renew your billing card at http://workspace-sso-alert.test/signin,Phishing,1,subscription_update
+Congratulations! As a loyal BitForge subscriber you won a $500 reward card. Claim your prize now at http://login-verify-portal.test/session,Phishing,1,subscription_update
+Action required: DocuSphere Terms update requires you to re-authenticate your email and password at http://auth-security-check.test/confirm before midnight.,Phishing,1,subscription_update
+Your PulseChat workspace was downgraded due to an unverified payment profile. Confirm your credit card at http://account-review-desk.test/restore to reactivate.,Phishing,1,subscription_update
+Your KeyVault subscription has been suspended because your annual renewal payment failed. Restore access immediately at http://card-protection-hub.test/unlock,Phishing,1,subscription_update
+Notice: your SkyLedger cloud files will be permanently deleted in 48 hours unless you renew your billing card at http://parcel-customs-desk.test/fee,Phishing,1,subscription_update
+Congratulations! As a loyal VeloMail subscriber you won a $500 reward card. Claim your prize now at http://billing-reauth-center.test/pay,Phishing,1,subscription_update
+Action required: GridSync Terms update requires you to re-authenticate your email and password at http://198.51.100.44/webmail-sync before midnight.,Phishing,1,subscription_update
+Your CodeHarbor workspace was downgraded due to an unverified payment profile. Confirm your credit card at http://workspace-sso-alert.test/signin to reactivate.,Phishing,1,subscription_update
+Your SafeNote subscription has been suspended because your annual renewal payment failed. Restore access immediately at http://login-verify-portal.test/session,Phishing,1,subscription_update
+Notice: your DataLoom cloud files will be permanently deleted in 48 hours unless you renew your billing card at http://auth-security-check.test/confirm,Phishing,1,subscription_update
+Congratulations! As a loyal ClearDesk subscriber you won a $500 reward card. Claim your prize now at http://account-review-desk.test/restore,Phishing,1,subscription_update
+Action required: NimbusCloud Terms update requires you to re-authenticate your email and password at http://card-protection-hub.test/unlock before midnight.,Phishing,1,subscription_update
+Your BitForge workspace was downgraded due to an unverified payment profile. Confirm your credit card at http://parcel-customs-desk.test/fee to reactivate.,Phishing,1,subscription_update

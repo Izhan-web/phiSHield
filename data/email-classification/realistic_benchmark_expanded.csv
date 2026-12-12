@@ -1,0 +1,201 @@
+text,label,label_num,category
+"Here is your ApexCloud login code: 849236. It expires after 10 minutes. If you did not ask for a code, you can ignore this message safely.",Legitimate,0,otp_2fa
+"Enter 390181 to confirm your identity on Veridian. For account safety, do not share this temporary code with anyone else.",Legitimate,0,otp_2fa
+"Here is your OakLeaf login code: 648123. It expires after 10 minutes. If you did not ask for a code, you can ignore this message safely.",Legitimate,0,otp_2fa
+"Enter 376033 to confirm your identity on Kestrel. For account safety, do not share this temporary code with anyone else.",Legitimate,0,otp_2fa
+"Here is your Boreal login code: 934506. It expires after 10 minutes. If you did not ask for a code, you can ignore this message safely.",Legitimate,0,otp_2fa
+"Enter 613334 to confirm your identity on Cobalt. For account safety, do not share this temporary code with anyone else.",Legitimate,0,otp_2fa
+"Here is your Meridian login code: 240222. It expires after 10 minutes. If you did not ask for a code, you can ignore this message safely.",Legitimate,0,otp_2fa
+"Enter 560943 to confirm your identity on LumenPay. For account safety, do not share this temporary code with anyone else.",Legitimate,0,otp_2fa
+"Here is your Pinecrest login code: 908312. It expires after 10 minutes. If you did not ask for a code, you can ignore this message safely.",Legitimate,0,otp_2fa
+"Enter 701991 to confirm your identity on Zenith. For account safety, do not share this temporary code with anyone else.",Legitimate,0,otp_2fa
+"Your ApexCloud password was updated moments ago. If you made this change, nothing else is required. Contact ApexCloud Support via our help page if this wasn't you.",Legitimate,0,password_change
+Password reset complete for your Veridian profile. Existing sessions were signed out. Reach out to customer support if you did not authorize this update.,Legitimate,0,password_change
+"Your OakLeaf password was updated moments ago. If you made this change, nothing else is required. Contact OakLeaf Support via our help page if this wasn't you.",Legitimate,0,password_change
+Password reset complete for your Kestrel profile. Existing sessions were signed out. Reach out to customer support if you did not authorize this update.,Legitimate,0,password_change
+"Your Boreal password was updated moments ago. If you made this change, nothing else is required. Contact Boreal Support via our help page if this wasn't you.",Legitimate,0,password_change
+Password reset complete for your Cobalt profile. Existing sessions were signed out. Reach out to customer support if you did not authorize this update.,Legitimate,0,password_change
+"Your Meridian password was updated moments ago. If you made this change, nothing else is required. Contact Meridian Support via our help page if this wasn't you.",Legitimate,0,password_change
+Password reset complete for your LumenPay profile. Existing sessions were signed out. Reach out to customer support if you did not authorize this update.,Legitimate,0,password_change
+"Your Pinecrest password was updated moments ago. If you made this change, nothing else is required. Contact Pinecrest Support via our help page if this wasn't you.",Legitimate,0,password_change
+Password reset complete for your Zenith profile. Existing sessions were signed out. Reach out to customer support if you did not authorize this update.,Legitimate,0,password_change
+"We noticed a new sign-in on ApexCloud from Brave on Linux. If that was you, no action is needed. Otherwise, review your connected devices in Settings.",Legitimate,0,login_alert
+Security notice from Veridian: two-factor authentication was used to approve a new browser session. Visit your security log anytime to manage active sessions.,Legitimate,0,login_alert
+"We noticed a new sign-in on OakLeaf from Brave on Linux. If that was you, no action is needed. Otherwise, review your connected devices in Settings.",Legitimate,0,login_alert
+Security notice from Kestrel: two-factor authentication was used to approve a new browser session. Visit your security log anytime to manage active sessions.,Legitimate,0,login_alert
+"We noticed a new sign-in on Boreal from Brave on Linux. If that was you, no action is needed. Otherwise, review your connected devices in Settings.",Legitimate,0,login_alert
+Security notice from Cobalt: two-factor authentication was used to approve a new browser session. Visit your security log anytime to manage active sessions.,Legitimate,0,login_alert
+"We noticed a new sign-in on Meridian from Brave on Linux. If that was you, no action is needed. Otherwise, review your connected devices in Settings.",Legitimate,0,login_alert
+Security notice from LumenPay: two-factor authentication was used to approve a new browser session. Visit your security log anytime to manage active sessions.,Legitimate,0,login_alert
+"We noticed a new sign-in on Pinecrest from Brave on Linux. If that was you, no action is needed. Otherwise, review your connected devices in Settings.",Legitimate,0,login_alert
+Security notice from Zenith: two-factor authentication was used to approve a new browser session. Visit your security log anytime to manage active sessions.,Legitimate,0,login_alert
+Your Union Trust checking statement for last month is now available in your online banking portal. No reply is needed if you use paperless statements.,Legitimate,0,bank_notification
+Cornerstone Bank alert: a debit purchase of $73.25 was approved at Local Market. Call the number on the back of your card if you do not recognize this charge.,Legitimate,0,bank_notification
+Your SilverLake Credit checking statement for last month is now available in your online banking portal. No reply is needed if you use paperless statements.,Legitimate,0,bank_notification
+MetroFederal alert: a debit purchase of $17.35 was approved at Local Market. Call the number on the back of your card if you do not recognize this charge.,Legitimate,0,bank_notification
+Your Bayview Bank checking statement for last month is now available in your online banking portal. No reply is needed if you use paperless statements.,Legitimate,0,bank_notification
+Heritage Savings alert: a debit purchase of $34.56 was approved at Local Market. Call the number on the back of your card if you do not recognize this charge.,Legitimate,0,bank_notification
+Your Union Trust checking statement for last month is now available in your online banking portal. No reply is needed if you use paperless statements.,Legitimate,0,bank_notification
+Cornerstone Bank alert: a debit purchase of $204.48 was approved at Local Market. Call the number on the back of your card if you do not recognize this charge.,Legitimate,0,bank_notification
+Your SilverLake Credit checking statement for last month is now available in your online banking portal. No reply is needed if you use paperless statements.,Legitimate,0,bank_notification
+MetroFederal alert: a debit purchase of $203.32 was approved at Local Market. Call the number on the back of your card if you do not recognize this charge.,Legitimate,0,bank_notification
+Thanks for shopping at CedarHome! Order #CS-52619 is confirmed and being packed for shipment. We will email your tracking details once the parcel ships.,Legitimate,0,order_confirmation
+We received your PaperMill order #CS-80667. Your items are in stock and queued for dispatch within two business days.,Legitimate,0,order_confirmation
+Thanks for shopping at PeakOutdoor! Order #CS-26406 is confirmed and being packed for shipment. We will email your tracking details once the parcel ships.,Legitimate,0,order_confirmation
+We received your RoastCraft order #CS-82215. Your items are in stock and queued for dispatch within two business days.,Legitimate,0,order_confirmation
+Thanks for shopping at Bluebell Books! Order #CS-37436 is confirmed and being packed for shipment. We will email your tracking details once the parcel ships.,Legitimate,0,order_confirmation
+We received your SoundWave order #CS-12612. Your items are in stock and queued for dispatch within two business days.,Legitimate,0,order_confirmation
+Thanks for shopping at TerraGoods! Order #CS-72201 is confirmed and being packed for shipment. We will email your tracking details once the parcel ships.,Legitimate,0,order_confirmation
+We received your VerveApparel order #CS-52889. Your items are in stock and queued for dispatch within two business days.,Legitimate,0,order_confirmation
+Thanks for shopping at CedarHome! Order #CS-68404 is confirmed and being packed for shipment. We will email your tracking details once the parcel ships.,Legitimate,0,order_confirmation
+We received your PaperMill order #CS-90323. Your items are in stock and queued for dispatch within two business days.,Legitimate,0,order_confirmation
+"Your CedarHome order has shipped via AtlasFreight. Tracking details are available in your CedarHome order history, and delivery is expected within three business days.",Legitimate,0,delivery_update
+Delivery confirmation: FalconPost delivered your PaperMill package to your front door this afternoon. Thank you for ordering with us.,Legitimate,0,delivery_update
+"Your PeakOutdoor order has shipped via RedLine Courier. Tracking details are available in your PeakOutdoor order history, and delivery is expected within three business days.",Legitimate,0,delivery_update
+Delivery confirmation: HarborExpress delivered your RoastCraft package to your front door this afternoon. Thank you for ordering with us.,Legitimate,0,delivery_update
+"Your Bluebell Books order has shipped via AtlasFreight. Tracking details are available in your Bluebell Books order history, and delivery is expected within three business days.",Legitimate,0,delivery_update
+Delivery confirmation: FalconPost delivered your SoundWave package to your front door this afternoon. Thank you for ordering with us.,Legitimate,0,delivery_update
+"Your TerraGoods order has shipped via RedLine Courier. Tracking details are available in your TerraGoods order history, and delivery is expected within three business days.",Legitimate,0,delivery_update
+Delivery confirmation: HarborExpress delivered your VerveApparel package to your front door this afternoon. Thank you for ordering with us.,Legitimate,0,delivery_update
+"Your CedarHome order has shipped via AtlasFreight. Tracking details are available in your CedarHome order history, and delivery is expected within three business days.",Legitimate,0,delivery_update
+Delivery confirmation: FalconPost delivered your PaperMill package to your front door this afternoon. Thank you for ordering with us.,Legitimate,0,delivery_update
+Payment confirmation from ApexCloud: your automatic payment of $142.52 succeeded. A PDF receipt is stored in your billing settings.,Legitimate,0,billing_payment
+Refund notice: Veridian credited $10.13 back to your original payment method. Funds typically appear within 3 to 5 business days.,Legitimate,0,billing_payment
+Payment confirmation from OakLeaf: your automatic payment of $77.29 succeeded. A PDF receipt is stored in your billing settings.,Legitimate,0,billing_payment
+Refund notice: Kestrel credited $68.11 back to your original payment method. Funds typically appear within 3 to 5 business days.,Legitimate,0,billing_payment
+Payment confirmation from Boreal: your automatic payment of $42.31 succeeded. A PDF receipt is stored in your billing settings.,Legitimate,0,billing_payment
+Refund notice: Cobalt credited $49.13 back to your original payment method. Funds typically appear within 3 to 5 business days.,Legitimate,0,billing_payment
+Payment confirmation from Meridian: your automatic payment of $105.77 succeeded. A PDF receipt is stored in your billing settings.,Legitimate,0,billing_payment
+Refund notice: LumenPay credited $90.53 back to your original payment method. Funds typically appear within 3 to 5 business days.,Legitimate,0,billing_payment
+Payment confirmation from Pinecrest: your automatic payment of $34.31 succeeded. A PDF receipt is stored in your billing settings.,Legitimate,0,billing_payment
+Refund notice: Zenith credited $97.62 back to your original payment method. Funds typically appear within 3 to 5 business days.,Legitimate,0,billing_payment
+Your ApexCloud Pro membership has been renewed for another year. You can manage renewal preferences anytime inside Account Settings.,Legitimate,0,subscription_update
+Auto-renewal canceled on Veridian: you will retain full access through the end of your current billing cycle with no further charges.,Legitimate,0,subscription_update
+Your OakLeaf Pro membership has been renewed for another year. You can manage renewal preferences anytime inside Account Settings.,Legitimate,0,subscription_update
+Auto-renewal canceled on Kestrel: you will retain full access through the end of your current billing cycle with no further charges.,Legitimate,0,subscription_update
+Your Boreal Pro membership has been renewed for another year. You can manage renewal preferences anytime inside Account Settings.,Legitimate,0,subscription_update
+Auto-renewal canceled on Cobalt: you will retain full access through the end of your current billing cycle with no further charges.,Legitimate,0,subscription_update
+Your Meridian Pro membership has been renewed for another year. You can manage renewal preferences anytime inside Account Settings.,Legitimate,0,subscription_update
+Auto-renewal canceled on LumenPay: you will retain full access through the end of your current billing cycle with no further charges.,Legitimate,0,subscription_update
+Your Pinecrest Pro membership has been renewed for another year. You can manage renewal preferences anytime inside Account Settings.,Legitimate,0,subscription_update
+Auto-renewal canceled on Zenith: you will retain full access through the end of your current billing cycle with no further charges.,Legitimate,0,subscription_update
+"Hi team, please find the updated sprint schedule for next week. Our Thursday standup moves to 10:30 AM in Room 204. Let me know if anyone has a conflict.",Legitimate,0,general_legit
+Reminder: your dental checkup with Oak Street Dental is scheduled for Tuesday at 9:00 AM. Call our front desk if you need to reschedule.,Legitimate,0,general_legit
+Support ticket #48192 has been resolved. Our engineering team deployed the fix for your export issue—please reply to this thread if anything else comes up.,Legitimate,0,general_legit
+Your library hold for 'Designing Data-Intensive Applications' is ready for pickup at the Main Branch front desk until Friday.,Legitimate,0,general_legit
+"Hi Maya, thanks for sending the slides yesterday. I added two comments on slide 7 and uploaded the final PDF to the shared folder.",Legitimate,0,general_legit
+Monthly community digest: here are the top five open-source releases and weekend workshop announcements from our local developer group.,Legitimate,0,general_legit
+Your flight itinerary for trip #7721 is confirmed for departure at 7:45 AM. Online check-in opens 24 hours before takeoff.,Legitimate,0,general_legit
+Course announcement: Lab 4 submission deadline has been extended to Sunday at 11:59 PM on the university learning portal.,Legitimate,0,general_legit
+"Hello, your annual car insurance policy documents are now stored in your policyholder portal. No action is needed unless you want to update coverage.",Legitimate,0,general_legit
+Meeting notes from today's product sync are attached in the shared workspace. Action items are assigned under each owner's name.,Legitimate,0,general_legit
+Thank you for registering for the Spring Security Webinar. Your calendar invite and viewing link are included in your confirmation page.,Legitimate,0,general_legit
+IT Helpdesk update: campus Wi-Fi maintenance is scheduled for Saturday 1:00 AM to 3:00 AM. Wired connections will not be affected.,Legitimate,0,general_legit
+"Hi David, could you review the pull request for the logging refactor before end of day? Everything passes the unit test suite.",Legitimate,0,general_legit
+Your gym membership freeze request has been approved for January. Billing will pause automatically and resume on February 1.,Legitimate,0,general_legit
+Receipt for your charitable donation of $50.00 to City Food Bank. Thank you for supporting local families this winter.,Legitimate,0,general_legit
+Parking permit renewal reminder: campus permits for the spring semester open next Monday through the university transportation portal.,Legitimate,0,general_legit
+"Hi Sarah, lunch is still on for 12:30 PM at the corner cafe. Text me if you are running a few minutes behind.",Legitimate,0,general_legit
+Your warranty registration for Model K-200 Espresso Machine is complete. Keep your original store receipt for service requests.,Legitimate,0,general_legit
+Quarterly HR notice: open enrollment for health benefits closes on November 20. Log in to the HR portal if you wish to change plans.,Legitimate,0,general_legit
+Newsletter: three new hiking trails reopened in the state park after trail crews finished bridge repairs last week.,Legitimate,0,general_legit
+URGENT ACTION REQUIRED: Your ApexCloud account has been suspended due to unusual login activity. Verify your account within 24 hours at http://secure-verify-portal.example/login or lose access permanently.,Phishing,1,phishing_modern
+Security Alert: someone attempted to change your Veridian password from Moscow. Click here to cancel this request and confirm your identity: http://account-restore-check.example/auth,Phishing,1,phishing_modern
+Final Warning: your OakLeaf profile failed routine verification. Validate your credentials immediately to avoid account termination: http://billing-update-center.example/pay,Phishing,1,phishing_modern
+Your Kestrel two-factor authentication was disabled by an unknown device. Re-enable protection and confirm your password at http://mail-quota-sync.example/upgrade,Phishing,1,phishing_modern
+Account Notice: we detected unauthorized access on Boreal. Sign in through our emergency verification portal within 12 hours: http://parcel-redelivery-fee.example/claim,Phishing,1,phishing_modern
+Immediate action required: your Heritage Savings debit card is locked after a suspicious overseas charge. Update payment information now at http://192.168.45.12/verify-session,Phishing,1,phishing_modern
+"Union Trust Fraud Department: a wire transfer of $2,450 is pending from your checking account. Click here to block this transfer: http://tax-disbursement-now.example/refund",Phishing,1,phishing_modern
+Your Cornerstone Bank online banking session has expired due to a security policy upgrade. Re-enter your card number and PIN at http://sso-reauth-helpdesk.example/signin,Phishing,1,phishing_modern
+Unpaid balance notice: your SilverLake Credit credit card autopay was declined. Update your billing details today to avoid a $45 late penalty: http://secure-verify-portal.example/login,Phishing,1,phishing_modern
+MetroFederal Alert: your account will be frozen tonight unless you confirm your bank account details via http://account-restore-check.example/auth,Phishing,1,phishing_modern
+Your ApexCloud parcel is held at customs due to an unpaid $3.40 clearance fee. Pay online now to reschedule delivery: http://billing-update-center.example/pay,Phishing,1,phishing_modern
+Delivery failed: Veridian driver could not verify your address. Confirm your home address and card for redelivery at http://mail-quota-sync.example/upgrade,Phishing,1,phishing_modern
+IT Helpdesk: your corporate mailbox has reached 99% storage capacity. Open the webmail upgrade link to keep receiving messages: http://parcel-redelivery-fee.example/claim,Phishing,1,phishing_modern
+Payroll Department: your direct deposit form requires re-authentication before Friday's pay run. Sign in at http://192.168.45.12/verify-session,Phishing,1,phishing_modern
+Tax Refund Notice: you have a pending government refund of $718.50. Claim your refund before the deadline expires at http://tax-disbursement-now.example/refund,Phishing,1,phishing_modern
+"Congratulations! Your email was randomly selected for a $1,000 Cobalt gift voucher. Claim your prize within 6 hours at http://sso-reauth-helpdesk.example/signin",Phishing,1,phishing_modern
+Invoice #INV-9004 is overdue by 14 days. Open the attached payment portal immediately to settle your balance: http://secure-verify-portal.example/login,Phishing,1,phishing_modern
+DocuSign Notice: HR shared a confidential compensation agreement for your signature. Log in with your corporate email at http://account-restore-check.example/auth,Phishing,1,phishing_modern
+Microsoft 365 Quarantine: 4 incoming messages are blocked on your server. Release held emails now via http://billing-update-center.example/pay,Phishing,1,phishing_modern
+Subscription Suspended: your Zenith cloud storage payment failed. Re-enter your credit card before files are deleted at http://mail-quota-sync.example/upgrade,Phishing,1,phishing_modern
+URGENT ACTION REQUIRED: Your ApexCloud account has been suspended due to unusual login activity. Verify your account within 24 hours at http://parcel-redelivery-fee.example/claim or lose access permanently.,Phishing,1,phishing_modern
+Security Alert: someone attempted to change your Veridian password from Moscow. Click here to cancel this request and confirm your identity: http://192.168.45.12/verify-session,Phishing,1,phishing_modern
+Final Warning: your OakLeaf profile failed routine verification. Validate your credentials immediately to avoid account termination: http://tax-disbursement-now.example/refund,Phishing,1,phishing_modern
+Your Kestrel two-factor authentication was disabled by an unknown device. Re-enable protection and confirm your password at http://sso-reauth-helpdesk.example/signin,Phishing,1,phishing_modern
+Account Notice: we detected unauthorized access on Boreal. Sign in through our emergency verification portal within 12 hours: http://secure-verify-portal.example/login,Phishing,1,phishing_modern
+Immediate action required: your Cornerstone Bank debit card is locked after a suspicious overseas charge. Update payment information now at http://account-restore-check.example/auth,Phishing,1,phishing_modern
+"SilverLake Credit Fraud Department: a wire transfer of $2,450 is pending from your checking account. Click here to block this transfer: http://billing-update-center.example/pay",Phishing,1,phishing_modern
+Your MetroFederal online banking session has expired due to a security policy upgrade. Re-enter your card number and PIN at http://mail-quota-sync.example/upgrade,Phishing,1,phishing_modern
+Unpaid balance notice: your Bayview Bank credit card autopay was declined. Update your billing details today to avoid a $45 late penalty: http://parcel-redelivery-fee.example/claim,Phishing,1,phishing_modern
+Heritage Savings Alert: your account will be frozen tonight unless you confirm your bank account details via http://192.168.45.12/verify-session,Phishing,1,phishing_modern
+Your ApexCloud parcel is held at customs due to an unpaid $3.40 clearance fee. Pay online now to reschedule delivery: http://tax-disbursement-now.example/refund,Phishing,1,phishing_modern
+Delivery failed: Veridian driver could not verify your address. Confirm your home address and card for redelivery at http://sso-reauth-helpdesk.example/signin,Phishing,1,phishing_modern
+IT Helpdesk: your corporate mailbox has reached 99% storage capacity. Open the webmail upgrade link to keep receiving messages: http://secure-verify-portal.example/login,Phishing,1,phishing_modern
+Payroll Department: your direct deposit form requires re-authentication before Friday's pay run. Sign in at http://account-restore-check.example/auth,Phishing,1,phishing_modern
+Tax Refund Notice: you have a pending government refund of $718.50. Claim your refund before the deadline expires at http://billing-update-center.example/pay,Phishing,1,phishing_modern
+"Congratulations! Your email was randomly selected for a $1,000 Cobalt gift voucher. Claim your prize within 6 hours at http://mail-quota-sync.example/upgrade",Phishing,1,phishing_modern
+Invoice #INV-1802 is overdue by 14 days. Open the attached payment portal immediately to settle your balance: http://parcel-redelivery-fee.example/claim,Phishing,1,phishing_modern
+DocuSign Notice: HR shared a confidential compensation agreement for your signature. Log in with your corporate email at http://192.168.45.12/verify-session,Phishing,1,phishing_modern
+Microsoft 365 Quarantine: 4 incoming messages are blocked on your server. Release held emails now via http://tax-disbursement-now.example/refund,Phishing,1,phishing_modern
+Subscription Suspended: your Zenith cloud storage payment failed. Re-enter your credit card before files are deleted at http://sso-reauth-helpdesk.example/signin,Phishing,1,phishing_modern
+URGENT ACTION REQUIRED: Your ApexCloud account has been suspended due to unusual login activity. Verify your account within 24 hours at http://secure-verify-portal.example/login or lose access permanently.,Phishing,1,phishing_modern
+Security Alert: someone attempted to change your Veridian password from Moscow. Click here to cancel this request and confirm your identity: http://account-restore-check.example/auth,Phishing,1,phishing_modern
+Final Warning: your OakLeaf profile failed routine verification. Validate your credentials immediately to avoid account termination: http://billing-update-center.example/pay,Phishing,1,phishing_modern
+Your Kestrel two-factor authentication was disabled by an unknown device. Re-enable protection and confirm your password at http://mail-quota-sync.example/upgrade,Phishing,1,phishing_modern
+Account Notice: we detected unauthorized access on Boreal. Sign in through our emergency verification portal within 12 hours: http://parcel-redelivery-fee.example/claim,Phishing,1,phishing_modern
+Immediate action required: your MetroFederal debit card is locked after a suspicious overseas charge. Update payment information now at http://192.168.45.12/verify-session,Phishing,1,phishing_modern
+"Bayview Bank Fraud Department: a wire transfer of $2,450 is pending from your checking account. Click here to block this transfer: http://tax-disbursement-now.example/refund",Phishing,1,phishing_modern
+Your Heritage Savings online banking session has expired due to a security policy upgrade. Re-enter your card number and PIN at http://sso-reauth-helpdesk.example/signin,Phishing,1,phishing_modern
+Unpaid balance notice: your Union Trust credit card autopay was declined. Update your billing details today to avoid a $45 late penalty: http://secure-verify-portal.example/login,Phishing,1,phishing_modern
+Cornerstone Bank Alert: your account will be frozen tonight unless you confirm your bank account details via http://account-restore-check.example/auth,Phishing,1,phishing_modern
+Your ApexCloud parcel is held at customs due to an unpaid $3.40 clearance fee. Pay online now to reschedule delivery: http://billing-update-center.example/pay,Phishing,1,phishing_modern
+Delivery failed: Veridian driver could not verify your address. Confirm your home address and card for redelivery at http://mail-quota-sync.example/upgrade,Phishing,1,phishing_modern
+IT Helpdesk: your corporate mailbox has reached 99% storage capacity. Open the webmail upgrade link to keep receiving messages: http://parcel-redelivery-fee.example/claim,Phishing,1,phishing_modern
+Payroll Department: your direct deposit form requires re-authentication before Friday's pay run. Sign in at http://192.168.45.12/verify-session,Phishing,1,phishing_modern
+Tax Refund Notice: you have a pending government refund of $718.50. Claim your refund before the deadline expires at http://tax-disbursement-now.example/refund,Phishing,1,phishing_modern
+"Congratulations! Your email was randomly selected for a $1,000 Cobalt gift voucher. Claim your prize within 6 hours at http://sso-reauth-helpdesk.example/signin",Phishing,1,phishing_modern
+Invoice #INV-3767 is overdue by 14 days. Open the attached payment portal immediately to settle your balance: http://secure-verify-portal.example/login,Phishing,1,phishing_modern
+DocuSign Notice: HR shared a confidential compensation agreement for your signature. Log in with your corporate email at http://account-restore-check.example/auth,Phishing,1,phishing_modern
+Microsoft 365 Quarantine: 4 incoming messages are blocked on your server. Release held emails now via http://billing-update-center.example/pay,Phishing,1,phishing_modern
+Subscription Suspended: your Zenith cloud storage payment failed. Re-enter your credit card before files are deleted at http://mail-quota-sync.example/upgrade,Phishing,1,phishing_modern
+URGENT ACTION REQUIRED: Your ApexCloud account has been suspended due to unusual login activity. Verify your account within 24 hours at http://parcel-redelivery-fee.example/claim or lose access permanently.,Phishing,1,phishing_modern
+Security Alert: someone attempted to change your Veridian password from Moscow. Click here to cancel this request and confirm your identity: http://192.168.45.12/verify-session,Phishing,1,phishing_modern
+Final Warning: your OakLeaf profile failed routine verification. Validate your credentials immediately to avoid account termination: http://tax-disbursement-now.example/refund,Phishing,1,phishing_modern
+Your Kestrel two-factor authentication was disabled by an unknown device. Re-enable protection and confirm your password at http://sso-reauth-helpdesk.example/signin,Phishing,1,phishing_modern
+Account Notice: we detected unauthorized access on Boreal. Sign in through our emergency verification portal within 12 hours: http://secure-verify-portal.example/login,Phishing,1,phishing_modern
+Immediate action required: your Heritage Savings debit card is locked after a suspicious overseas charge. Update payment information now at http://account-restore-check.example/auth,Phishing,1,phishing_modern
+"Union Trust Fraud Department: a wire transfer of $2,450 is pending from your checking account. Click here to block this transfer: http://billing-update-center.example/pay",Phishing,1,phishing_modern
+Your Cornerstone Bank online banking session has expired due to a security policy upgrade. Re-enter your card number and PIN at http://mail-quota-sync.example/upgrade,Phishing,1,phishing_modern
+Unpaid balance notice: your SilverLake Credit credit card autopay was declined. Update your billing details today to avoid a $45 late penalty: http://parcel-redelivery-fee.example/claim,Phishing,1,phishing_modern
+MetroFederal Alert: your account will be frozen tonight unless you confirm your bank account details via http://192.168.45.12/verify-session,Phishing,1,phishing_modern
+Your ApexCloud parcel is held at customs due to an unpaid $3.40 clearance fee. Pay online now to reschedule delivery: http://tax-disbursement-now.example/refund,Phishing,1,phishing_modern
+Delivery failed: Veridian driver could not verify your address. Confirm your home address and card for redelivery at http://sso-reauth-helpdesk.example/signin,Phishing,1,phishing_modern
+IT Helpdesk: your corporate mailbox has reached 99% storage capacity. Open the webmail upgrade link to keep receiving messages: http://secure-verify-portal.example/login,Phishing,1,phishing_modern
+Payroll Department: your direct deposit form requires re-authentication before Friday's pay run. Sign in at http://account-restore-check.example/auth,Phishing,1,phishing_modern
+Tax Refund Notice: you have a pending government refund of $718.50. Claim your refund before the deadline expires at http://billing-update-center.example/pay,Phishing,1,phishing_modern
+"Congratulations! Your email was randomly selected for a $1,000 Cobalt gift voucher. Claim your prize within 6 hours at http://mail-quota-sync.example/upgrade",Phishing,1,phishing_modern
+Invoice #INV-1049 is overdue by 14 days. Open the attached payment portal immediately to settle your balance: http://parcel-redelivery-fee.example/claim,Phishing,1,phishing_modern
+DocuSign Notice: HR shared a confidential compensation agreement for your signature. Log in with your corporate email at http://192.168.45.12/verify-session,Phishing,1,phishing_modern
+Microsoft 365 Quarantine: 4 incoming messages are blocked on your server. Release held emails now via http://tax-disbursement-now.example/refund,Phishing,1,phishing_modern
+Subscription Suspended: your Zenith cloud storage payment failed. Re-enter your credit card before files are deleted at http://sso-reauth-helpdesk.example/signin,Phishing,1,phishing_modern
+URGENT ACTION REQUIRED: Your ApexCloud account has been suspended due to unusual login activity. Verify your account within 24 hours at http://secure-verify-portal.example/login or lose access permanently.,Phishing,1,phishing_modern
+Security Alert: someone attempted to change your Veridian password from Moscow. Click here to cancel this request and confirm your identity: http://account-restore-check.example/auth,Phishing,1,phishing_modern
+Final Warning: your OakLeaf profile failed routine verification. Validate your credentials immediately to avoid account termination: http://billing-update-center.example/pay,Phishing,1,phishing_modern
+Your Kestrel two-factor authentication was disabled by an unknown device. Re-enable protection and confirm your password at http://mail-quota-sync.example/upgrade,Phishing,1,phishing_modern
+Account Notice: we detected unauthorized access on Boreal. Sign in through our emergency verification portal within 12 hours: http://parcel-redelivery-fee.example/claim,Phishing,1,phishing_modern
+Immediate action required: your Cornerstone Bank debit card is locked after a suspicious overseas charge. Update payment information now at http://192.168.45.12/verify-session,Phishing,1,phishing_modern
+"SilverLake Credit Fraud Department: a wire transfer of $2,450 is pending from your checking account. Click here to block this transfer: http://tax-disbursement-now.example/refund",Phishing,1,phishing_modern
+Your MetroFederal online banking session has expired due to a security policy upgrade. Re-enter your card number and PIN at http://sso-reauth-helpdesk.example/signin,Phishing,1,phishing_modern
+Unpaid balance notice: your Bayview Bank credit card autopay was declined. Update your billing details today to avoid a $45 late penalty: http://secure-verify-portal.example/login,Phishing,1,phishing_modern
+Heritage Savings Alert: your account will be frozen tonight unless you confirm your bank account details via http://account-restore-check.example/auth,Phishing,1,phishing_modern
+Your ApexCloud parcel is held at customs due to an unpaid $3.40 clearance fee. Pay online now to reschedule delivery: http://billing-update-center.example/pay,Phishing,1,phishing_modern
+Delivery failed: Veridian driver could not verify your address. Confirm your home address and card for redelivery at http://mail-quota-sync.example/upgrade,Phishing,1,phishing_modern
+IT Helpdesk: your corporate mailbox has reached 99% storage capacity. Open the webmail upgrade link to keep receiving messages: http://parcel-redelivery-fee.example/claim,Phishing,1,phishing_modern
+Payroll Department: your direct deposit form requires re-authentication before Friday's pay run. Sign in at http://192.168.45.12/verify-session,Phishing,1,phishing_modern
+Tax Refund Notice: you have a pending government refund of $718.50. Claim your refund before the deadline expires at http://tax-disbursement-now.example/refund,Phishing,1,phishing_modern
+"Congratulations! Your email was randomly selected for a $1,000 Cobalt gift voucher. Claim your prize within 6 hours at http://sso-reauth-helpdesk.example/signin",Phishing,1,phishing_modern
+Invoice #INV-5850 is overdue by 14 days. Open the attached payment portal immediately to settle your balance: http://secure-verify-portal.example/login,Phishing,1,phishing_modern
+DocuSign Notice: HR shared a confidential compensation agreement for your signature. Log in with your corporate email at http://account-restore-check.example/auth,Phishing,1,phishing_modern
+Microsoft 365 Quarantine: 4 incoming messages are blocked on your server. Release held emails now via http://billing-update-center.example/pay,Phishing,1,phishing_modern
+Subscription Suspended: your Zenith cloud storage payment failed. Re-enter your credit card before files are deleted at http://mail-quota-sync.example/upgrade,Phishing,1,phishing_modern

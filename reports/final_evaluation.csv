@@ -1,0 +1,6 @@
+test_set,samples,accuracy,precision,recall,f1_score,roc_auc,fpr,tp,tn,fp,fn
+"orig_test (3,503)",3503,0.9806,0.989,0.9587,0.9736,0.9985,0.0064,1253,2182,14,54
+transactional_test,786,1.0,,,,,0.0,0,786,0,0
+nazario_test,305,0.9836,,0.9836,,,,300,0,0,5
+combined_test,4594,0.9841,0.9911,0.9634,0.977,0.9972,0.0047,1553,2968,14,59
+realistic_benchmark (200),200,0.96,1.0,0.92,0.9583,0.9998,0.0,92,100,0,8
