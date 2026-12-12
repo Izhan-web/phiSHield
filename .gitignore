@@ -30,3 +30,6 @@ Thumbs.db
 # Temporary and log files
 *.log
 *.tmp
+
+# URL datasets and generated cleaned output
+data/url-dataset/
