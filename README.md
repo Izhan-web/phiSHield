@@ -1,7 +1,7 @@
 # Phishield — Phase 1: Email Phishing Detection ML Model
 
 **Phishield** is a beginner-friendly, traditional Machine Learning toolkit for detecting phishing emails.  
-Phase 1 implements a complete, leak-free email classification pipeline using **Python** and **Scikit-learn** that runs on ordinary laptop hardware without deep learning, LLMs, or paid APIs.
+Phase 1 implements an email classification pipeline using **Python** and **Scikit-learn** that runs on ordinary laptop hardware without deep learning, LLMs, or paid APIs. It is trained and evaluated on email, not SMS.
 
 ---
 
@@ -45,6 +45,8 @@ Phishield/
 │   ├── data_preprocessing.py                     # Dataset cleaning, merging & leakage checks
 │   ├── train_email_model.py                      # Pipeline training, evaluation & model saving
 │   ├── evaluate_email_model.py                   # Metrics, plots & saved model inspection
+│   ├── compare_models_cv.py                       # Training-only, five-fold model comparison
+│   ├── inspect_top_words.py                       # Saved-model feature-weight inspection
 │   ├── suspicious_indicators.py                  # Separate rule-based phrase detector
 │   └── email_prediction.py                       # Interactive & CLI prediction program
 ├── .gitignore
@@ -60,12 +62,13 @@ Phishield/
 2. **`data/phishing-curated/Nazario.csv` (`Phishing`):** `1,565` raw rows → `1,524` unique phishing emails (after removing `2` empty-body rows, `2` `FOLDER INTERNAL DATA` mbox artifacts, and duplicates) → `1,219` `train` / `305` `nazario_test`.
 3. **`data/email-classification/full_dataset.csv` (`verify_code` + `updates` → `Legitimate`):** `4,494` rows → `3,903` verified transactional emails (after removing `224` `{...}` template-brace rows, `3` misleading entries, and duplicates) → `3,117` `train` / `786` `transactional_test`, split using `GroupShuffleSplit` on digit-masked `template_key`.
 4. **Balanced Modern Transactional & Phishing Additions (`train` only):**
-   - `realistic_transactional_train_expanded.csv` (`240` diverse legitimate notifications across OTP/2FA, password changes, login alerts, bank notifications, order confirmations, delivery updates, billing/payments, and subscription updates; `210` unique non-overlapping added to `train`).
+   - `realistic_transactional_train_expanded.csv` (`240` diverse legitimate notifications across OTP/2FA, password changes, login alerts, bank notifications, order confirmations, delivery updates, billing/payments, and subscription updates; `210` unique non-overlapping emails added to `train`).
    - `realistic_phishing_train_expanded.csv` (`240` diverse modern phishing lures covering the same 8 categories, added to `train`).
+   - In total, **450 realistic emails were added to training: 210 legitimate and 240 phishing**. The 30 remaining legitimate rows overlapped with existing training text and were not added.
 5. **Independent Realistic Benchmark (`eval` only, never used in training):**
-   - `realistic_benchmark_expanded.csv`: `200` unseen emails (`100` Legitimate + `100` modern Phishing) with distinct brands and domains.
+   - `realistic_benchmark_expanded.csv`: `200` self-made emails (`100` Legitimate + `100` modern Phishing). This is a small illustrative benchmark, not an external or broadly representative test set.
 
-- **Combined Dataset (`cleaned_emails_v2.csv`):** `23,390` records (`18,796` `train`: `12,108` Legitimate, `6,688` Phishing; `4,594` untouched test across `orig_test`, `transactional_test`, and `nazario_test`) with **`0` train/test or benchmark text overlap**.
+- **Combined Dataset (`cleaned_emails_v2.csv`):** `23,390` records (`18,796` `train`: `12,108` Legitimate, `6,688` Phishing; `4,594` held-out test emails across `orig_test`, `transactional_test`, and `nazario_test`) with **`0` exact normalized-text overlap** between training and test/benchmark emails. This exact-match check does not rule out near-duplicates.
 
 ---
 
@@ -88,9 +91,31 @@ Phishield/
 
 > **Important:** Benchmark accuracy (`96.00%` on `realistic_benchmark`, `98.41%` on `combined_test`) measures performance on static test datasets and does **not** guarantee real-world phishing detection against novel or evolving attacks.
 
+### Near-duplicate review
+
+The held-out test set was compared with training emails using character 3–5-gram TF-IDF and cosine similarity. The vocabulary and IDF weights were fitted on training emails only; pairs with similarity **at least `0.90`** were counted as near-duplicate candidates. **465 of 4,594** combined-test emails met this threshold. Excluding those candidates and rescoring the saved model gave **98.26% accuracy** and **95.60% phishing recall**, compared with **98.41%** and **96.34%** before exclusion. A high similarity score can reflect shared boilerplate or templates; it does not by itself prove data leakage. The dataset and saved model were not changed for this check.
+
+The `200`-email self-made benchmark has now also been examined for training similarity and `.test` strings. No benchmark email met the `0.90` similarity threshold, and none contained the literal `.test` substring. Replacing `.test` with `.com` in memory therefore changed no benchmark predictions. Because this benchmark is small and self-made, these checks do not establish performance on independent, real-world email or SMS.
+
+## 6. Training-Only Model Analysis
+
+The following five-fold stratified cross-validation results use only the `18,796` training emails. TF-IDF is fitted inside each fold with the same settings for each classifier. Metrics are fold means, with Phishing as the positive class.
+
+| Model | Accuracy | Precision | Recall | F1-Score |
+| :--- | :---: | :---: | :---: | :---: |
+| Linear SVM (`LinearSVC`, **without calibration**) | **0.9855** | 0.9811 | **0.9780** | **0.9796** |
+| Logistic Regression | 0.9782 | **0.9798** | 0.9586 | 0.9691 |
+| Multinomial Naive Bayes | 0.9695 | 0.9539 | 0.9607 | 0.9572 |
+
+These are cross-validation results on training data, not scores on the held-out test set. The Linear SVM in this comparison is uncalibrated; it is not the calibrated final model used by the prediction CLI.
+
+### Learned-word and dataset quirks
+
+Run `src.inspect_top_words` to see the 30 strongest terms for each class, averaged across the saved model's calibrated SVM folds, plus training-source counts for terms concentrated in one source. The counts show that some strong signals may reflect corpus-specific patterns rather than general phishing language: `enron`, `vince`, several year terms from `2000`–`2005`, and `spamassassin` are associated with the original training corpus. The term `test` is strongly associated with our own realistic phishing training emails: `210` of the `240` emails in that source contain `.test`. Treat these as review clues, not proof that any one term causes a prediction.
+
 ---
 
-## 6. Installation & Usage
+## 7. Installation & Usage
 
 ### Setup
 ```powershell
@@ -118,12 +143,23 @@ Inspect saved model metadata:
 .\.venv\Scripts\python.exe -m src.evaluate_email_model
 ```
 
+Compare classifiers with five-fold cross-validation on the training split only:
+```powershell
+.\.venv\Scripts\python.exe -m src.compare_models_cv
+```
+
+Inspect the saved model's strongest class-associated terms and source counts:
+```powershell
+.\.venv\Scripts\python.exe -m src.inspect_top_words
+```
+
 ---
 
-## 7. Known Limitations
+## 8. Known Limitations
 
+- **Email, not SMS:** The model was trained and evaluated on email text. It has not been tested or validated on SMS messages.
 - **Text-only analysis:** Inspects email body text only; does not verify sender domains, email headers, or SPF/DKIM/DMARC records.
-- **Benchmark ≠ real-world performance:** Real-world attackers constantly invent new phrasing, attachments, and HTML/image tricks not present in static datasets.
+- **Small self-made benchmark:** The 200-email benchmark has been studied for near-duplicates and `.test` strings, but it is not an independent or representative measure of real-world performance. Attackers use new phrasing, attachments, and HTML/image tricks not represented in these static datasets.
 - **No guarantee of detection:** Even with `92.00%` recall on the realistic benchmark, `8/100` subtle modern phishing emails were missed; always verify unexpected links or requests independently.
 - **Confidence score ≠ certainty:** Confidence is a calibrated probability estimate based on training patterns, not proof of safety or maliciousness.
 - **Suspicious indicators are heuristics:** Phrase matches from `src/suspicious_indicators.py` are independent clues and do not prove phishing on their own.
