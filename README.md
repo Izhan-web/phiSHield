@@ -32,8 +32,7 @@ Phishield/
 │       ├── realistic_phishing_train_expanded.csv       # 240 diverse modern phishing emails (train)
 │       └── realistic_benchmark_expanded.csv            # 200 unseen realistic emails (eval only)
 ├── models/
-│   ├── email_phishing_model_final.pkl            # Promoted final model (used by CLI)
-│   └── email_phishing_model_baseline.pkl         # Preserved previous baseline backup
+│   └── email_phishing_model_final.pkl            # Promoted final model (used by CLI)
 ├── notebooks/
 │   └── email_model_training.ipynb                # Step-by-step training & evaluation notebook
 ├── reports/
