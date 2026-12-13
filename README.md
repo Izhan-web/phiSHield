@@ -128,6 +128,12 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m src.train_email_model
 ```
 
+### Run the Streamlit app
+```powershell
+.\.venv\Scripts\python.exe -m streamlit run app.py
+```
+The Email tab also checks unique links found in the pasted message. Links are classified as text and are never opened; the combined verdict is **High risk** if the email or any link is classified as phishing, and otherwise **No phishing detected**.
+
 ### Run Email Prediction CLI
 Interactive mode (paste any email, type `END` on a new line):
 ```powershell
