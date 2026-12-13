@@ -55,6 +55,25 @@ class QRScannerTests(unittest.TestCase):
         self.assertEqual(result.decoded_url, url)
         self.assertEqual(result.prediction, prediction)
 
+    def test_cached_url_resources_are_passed_to_predictor(self) -> None:
+        url = "https://example.com/login"
+        image_path = self._write_qr_image(url, "cached-resources.png")
+        pipeline = object()
+        allowlist_domains = frozenset({"example.com"})
+
+        with patch("src.qr_scanner.predict_url") as predict:
+            scan_qr_image(
+                image_path,
+                pipeline=pipeline,
+                allowlist_domains=allowlist_domains,
+            )
+
+        predict.assert_called_once_with(
+            url,
+            pipeline=pipeline,
+            allowlist_domains=allowlist_domains,
+        )
+
     def test_blank_image_reports_no_qr_code(self) -> None:
         image_path = self.image_dir / "blank.png"
         image = np.full((200, 200), 255, dtype=np.uint8)

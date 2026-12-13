@@ -4,10 +4,11 @@ import argparse
 import ipaddress
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Dict, Optional, Union
+from typing import Dict, FrozenSet, Optional, Union
 from urllib.parse import urlsplit
 
 import cv2
+from sklearn.pipeline import Pipeline
 
 from src.url_prediction import predict_url
 
@@ -53,7 +54,11 @@ def _is_web_link(value: str) -> bool:
     return True
 
 
-def scan_qr_image(image_path: Union[str, Path]) -> QRScanResult:
+def scan_qr_image(
+    image_path: Union[str, Path],
+    pipeline: Optional[Pipeline] = None,
+    allowlist_domains: Optional[FrozenSet[str]] = None,
+) -> QRScanResult:
     """Decode one QR code from an image and classify it without opening its link."""
     path = Path(image_path)
     if not path.is_file():
@@ -66,7 +71,10 @@ def scan_qr_image(image_path: Union[str, Path]) -> QRScanResult:
     if image is None:
         return QRScanResult(f"Could not read image file: {path}")
 
-    decoded_text, _, _ = cv2.QRCodeDetector().detectAndDecode(image)
+    try:
+        decoded_text, _, _ = cv2.QRCodeDetector().detectAndDecode(image)
+    except cv2.error:
+        return QRScanResult(f"Could not decode image file: {path}")
     if not decoded_text:
         return QRScanResult("No QR code found in the image.")
 
@@ -79,7 +87,15 @@ def scan_qr_image(image_path: Union[str, Path]) -> QRScanResult:
     return QRScanResult(
         "QR code scanned and URL classified.",
         decoded_url=decoded_url,
-        prediction=predict_url(decoded_url),
+        prediction=(
+            predict_url(decoded_url)
+            if pipeline is None and allowlist_domains is None
+            else predict_url(
+                decoded_url,
+                pipeline=pipeline,
+                allowlist_domains=allowlist_domains,
+            )
+        ),
     )
 
 
