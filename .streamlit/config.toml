@@ -1,0 +1,21 @@
+[theme]
+base = "light"
+primaryColor = "#0055FF"
+backgroundColor = "#F2F4FD"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0A1A4A"
+linkColor = "#0055FF"
+redColor = "#FF5757"
+blueColor = "#30ADFF"
+borderColor = "#D9DFF3"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "'Space Grotesk':https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 16
+baseFontWeight = 400
+headingFontSizes = ["48px", "34px", "28px", "22px", "18px", "14px"]
+headingFontWeights = [700, 700, 600, 600, 600, 500]
+baseRadius = "0.75rem"
+buttonRadius = "0.5rem"
+showWidgetBorder = true
+linkUnderline = false

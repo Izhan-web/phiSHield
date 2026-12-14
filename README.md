@@ -33,6 +33,15 @@ Phishield/
 │       └── realistic_benchmark_expanded.csv            # 200 unseen realistic emails (eval only)
 ├── models/
 │   └── email_phishing_model_final.pkl            # Promoted final model (used by CLI)
+├── assets/
+│   └── phishield-logo.svg                        # Brand logo used by the app
+├── app_pages/
+│   ├── home.py                                   # Landing page
+│   ├── email.py                                  # Email and embedded-link checker
+│   ├── link.py                                   # Standalone link checker
+│   └── qr_code.py                                # QR image scanner
+├── .streamlit/
+│   └── config.toml                               # App theme and typography
 ├── notebooks/
 │   └── email_model_training.ipynb                # Step-by-step training & evaluation notebook
 ├── reports/
@@ -47,7 +56,9 @@ Phishield/
 │   ├── compare_models_cv.py                       # Training-only, five-fold model comparison
 │   ├── inspect_top_words.py                       # Saved-model feature-weight inspection
 │   ├── suspicious_indicators.py                  # Separate rule-based phrase detector
-│   └── email_prediction.py                       # Interactive & CLI prediction program
+│   ├── email_prediction.py                       # Interactive & CLI prediction program
+│   └── streamlit_ui.py                           # Shared app logic and presentation
+├── app.py                                         # Streamlit navigation entry point
 ├── .gitignore
 ├── requirements.txt
 └── README.md
@@ -132,7 +143,7 @@ python -m venv .venv
 ```powershell
 .\.venv\Scripts\python.exe -m streamlit run app.py
 ```
-The Email tab also checks unique links found in the pasted message. Links are classified as text and are never opened; the combined verdict is **High risk** if the email or any link is classified as phishing, and otherwise **No phishing detected**.
+The app has Home, Email, Link, and QR code pages. The Email page also checks unique links found in the pasted message. Links are classified as text and are never opened; the combined verdict is **High risk** if the email or any link is classified as phishing, and otherwise **No phishing detected**.
 
 ### Run Email Prediction CLI
 Interactive mode (paste any email, type `END` on a new line):
